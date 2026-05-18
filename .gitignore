@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+dataset_CS406/
+dataset_yolo/
+2yolo_format.py
+final_bill_model/
+saved_models/

@@ -1,0 +1,9 @@
+path: D:/prj_xulianh/dataset_yolo 
+train: images/train
+val: images/val
+test: images/test
+nc: 3
+names:
+  0: SELLER
+  1: TIMESTAMP
+  2: TOTAL_COST

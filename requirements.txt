@@ -1,0 +1,15 @@
+streamlit
+pandas
+plotly
+transformers
+joblib
+torch
+opencv-python
+numpy
+Pillow
+ultralytics
+vietocr
+easyocr
+tensorflow
+rapidfuzz
+tqdm
